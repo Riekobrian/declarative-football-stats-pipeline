@@ -1,0 +1,7 @@
+{
+  "extractor_version": "day5-passB-1.0",
+  "snapshot_ref": "20260418T063043Z_playwright_snapshot.yaml",
+  "expected_row_count": 20,
+  "actual_row_count": 0,
+  "standings": []
+}

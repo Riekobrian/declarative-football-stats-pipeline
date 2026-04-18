@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "extractor_version": "day4-passA-1.0",
+  "competition": "Unknown",
+  "season_label": "Unknown",
+  "source_url": "https://fbref.com/en/comps/9/Premier-League-Stats",
+  "page_title": "Unknown",
+  "extracted_at_utc": "2026-04-18T08:56:33.621465+00:00",
+  "country": null,
+  "tier_label": null,
+  "gender": null,
+  "league_structure_url": null,
+  "leaders": [],
+  "standings": [],
+  "warnings": [],
+  "provenance": {
+    "acquisition": "playwright",
+    "snapshot_ref": "20260418T063043Z_playwright_snapshot.yaml",
+    "llm": {
+      "provider": "Groq",
+      "model": "llama-3.3-70b-versatile"
+    }
+  }
+}

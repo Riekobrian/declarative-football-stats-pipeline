@@ -1,0 +1,23 @@
+role: document
+name: Premier League Stats | FBref.com
+children:
+  - role: heading
+    name: 2025-2026 Premier League Stats
+  - role: link
+    name: England
+  - role: heading
+    name: Most Goals
+  - role: text
+    name: Erling Haaland (Manchester City) - 22
+  - role: heading
+    name: Most Assists
+  - role: text
+    name: Bruno Fernandes (Manchester United) - 17
+  - role: heading
+    name: Most Clean Sheets
+  - role: text
+    name: David Raya (Arsenal) - 15
+  - role: heading
+    name: Squad Standard
+  - role: text
+    name: Arsenal 28 23 1 4 64 21 43 70

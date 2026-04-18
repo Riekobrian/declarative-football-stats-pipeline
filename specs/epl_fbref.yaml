@@ -1,0 +1,26 @@
+# Declarative EPL / FBref pipeline spec
+dataset:
+  id: epl_season
+  competition: "Premier League"
+  season_label: "2025-2026"
+
+sources:
+  primary:
+    kind: fbref_competition
+    url: "https://fbref.com/en/comps/9/Premier-League-Stats"
+
+# Day 2: where standings rows come from (drives acquisition + chunking later)
+standings:
+  # FBref embeds the full league table on the main competition stats page.
+  location: same_page
+  # When location is linked_subpage, set this to the absolute FBref URL for the table page.
+  linked_subpage_url: null
+  expected_row_count: 20
+  notes:
+    - "same_page: one MCP navigate to sources.primary.url; extract standings from that snapshot."
+    - "If FBref moves the table to a subpage, switch location to linked_subpage and set linked_subpage_url."
+
+entities:
+  - season_metadata
+  - league_leaders
+  - standings_table

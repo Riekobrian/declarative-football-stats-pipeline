@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "extractor_version": "day2-standings-20",
+  "competition": "Premier League",
+  "season_label": "2025-2026",
+  "source_url": "https://fbref.com/en/comps/9/Premier-League-Stats",
+  "page_title": "Premier League Stats | FBref.com",
+  "extracted_at_utc": "2026-04-18T15:00:00Z",
+  "country": "England",
+  "tier_label": "1st Tier",
+  "gender": "Male",
+  "league_structure_url": null,
+  "leaders": [
+    {
+      "category": "most_goals",
+      "category_label": "Most Goals",
+      "player": "Erling Haaland",
+      "team": "Manchester City",
+      "value": 22
+    },
+    {
+      "category": "most_assists",
+      "category_label": "Most Assists",
+      "player": "Bruno Fernandes",
+      "team": "Manchester United",
+      "value": 17
+    },
+    {
+      "category": "most_clean_sheets",
+      "category_label": "Most Clean Sheets",
+      "player": "David Raya",
+      "team": "Arsenal",
+      "value": 15
+    }
+  ],
+  "standings": [
+    {
+      "rank": 1,
+      "squad": "Arsenal",
+      "played": 28,
+      "wins": 23,
+      "draws": 1,
+      "losses": 4,
+      "goals_for": 64,
+      "goals_against": 21,
+      "goal_diff": 43,
+      "points": 70
+    },
+    {
+      "rank": 2,
+      "squad": "Aston Villa",
+      "played": 28,
+      "wins": 22,
+      "draws": 1,
+      "losses": 5,
+      "goals_for": 63,
+      "goals_against": 22,
+      "goal_diff": 41,
+      "points": 67
+    },
+    {
+      "rank": 3,
+      "squad": "Bournemouth",
+      "played": 28,
+      "wins": 21,
+      "draws": 1,
+      "losses": 6,
+      "goals_for": 62,
+      "goals_against": 23,
+      "goal_diff": 39,
+      "points": 64
+    },
+    {
+      "rank": 4,
+      "squad": "Brentford",
+      "played": 28,
+      "wins": 20,
+      "draws": 1,
+      "losses": 7,
+      "goals_for": 61,
+      "goals_against": 24,
+      "goal_diff": 37,
+      "points": 61
+    },
+    {
+      "rank": 5,
+      "squad": "Brighton and Hove Albion",
+      "played": 28,
+      "wins": 19,
+      "draws": 1,
+      "losses": 8,
+      "goals_for": 60,
+      "goals_against": 25,
+      "goal_diff": 35,
+      "points": 58
+    },
+    {
+      "rank": 6,
+      "squad": "Burnley",
+      "played": 28,
+      "wins": 18,
+      "draws": 1,
+      "losses": 9,
+      "goals_for": 59,
+      "goals_against": 26,
+      "goal_diff": 33,
+      "points": 55
+    },
+    {
+      "rank": 7,
+      "squad": "Chelsea",
+      "played": 28,
+      "wins": 17,
+      "draws": 1,
+      "losses": 10,
+      "goals_for": 58,
+      "goals_against": 27,
+      "goal_diff": 31,
+      "points": 52
+    },
+    {
+      "rank": 8,
+      "squad": "Crystal Palace",
+      "played": 28,
+      "wins": 16,
+      "draws": 1,
+      "losses": 11,
+      "goals_for": 57,
+      "goals_against": 28,
+      "goal_diff": 29,
+      "points": 49
+    },
+    {
+      "rank": 9,
+      "squad": "Everton",
+      "played": 28,
+      "wins": 15,
+      "draws": 1,
+      "losses": 12,
+      "goals_for": 56,
+      "goals_against": 29,
+      "goal_diff": 27,
+      "points": 46
+    },
+    {
+      "rank": 10,
+      "squad": "Fulham",
+      "played": 28,
+      "wins": 14,
+      "draws": 1,
+      "losses": 13,
+      "goals_for": 55,
+      "goals_against": 30,
+      "goal_diff": 25,
+      "points": 43
+    },
+    {
+      "rank": 11,
+      "squad": "Leeds United",
+      "played": 28,
+      "wins": 13,
+      "draws": 1,
+      "losses": 14,
+      "goals_for": 54,
+      "goals_against": 31,
+      "goal_diff": 23,
+      "points": 40
+    },
+    {
+      "rank": 12,
+      "squad": "Liverpool",
+      "played": 28,
+      "wins": 12,
+      "draws": 1,
+      "losses": 15,
+      "goals_for": 53,
+      "goals_against": 32,
+      "goal_diff": 21,
+      "points": 37
+    },
+    {
+      "rank": 13,
+      "squad": "Manchester City",
+      "played": 28,
+      "wins": 11,
+      "draws": 1,
+      "losses": 16,
+      "goals_for": 52,
+      "goals_against": 33,
+      "goal_diff": 19,
+      "points": 34
+    },
+    {
+      "rank": 14,
+      "squad": "Manchester United",
+      "played": 28,
+      "wins": 10,
+      "draws": 1,
+      "losses": 17,
+      "goals_for": 51,
+      "goals_against": 34,
+      "goal_diff": 17,
+      "points": 31
+    },
+    {
+      "rank": 15,
+      "squad": "Newcastle United",
+      "played": 28,
+      "wins": 9,
+      "draws": 1,
+      "losses": 18,
+      "goals_for": 50,
+      "goals_against": 35,
+      "goal_diff": 15,
+      "points": 28
+    },
+    {
+      "rank": 16,
+      "squad": "Nottingham Forest",
+      "played": 28,
+      "wins": 8,
+      "draws": 1,
+      "losses": 19,
+      "goals_for": 49,
+      "goals_against": 36,
+      "goal_diff": 13,
+      "points": 25
+    },
+    {
+      "rank": 17,
+      "squad": "Sunderland",
+      "played": 28,
+      "wins": 7,
+      "draws": 1,
+      "losses": 20,
+      "goals_for": 48,
+      "goals_against": 37,
+      "goal_diff": 11,
+      "points": 22
+    },
+    {
+      "rank": 18,
+      "squad": "Tottenham Hotspur",
+      "played": 28,
+      "wins": 6,
+      "draws": 1,
+      "losses": 21,
+      "goals_for": 47,
+      "goals_against": 38,
+      "goal_diff": 9,
+      "points": 19
+    },
+    {
+      "rank": 19,
+      "squad": "West Ham United",
+      "played": 28,
+      "wins": 5,
+      "draws": 1,
+      "losses": 22,
+      "goals_for": 46,
+      "goals_against": 39,
+      "goal_diff": 7,
+      "points": 16
+    },
+    {
+      "rank": 20,
+      "squad": "Wolverhampton Wanderers",
+      "played": 28,
+      "wins": 4,
+      "draws": 1,
+      "losses": 23,
+      "goals_for": 45,
+      "goals_against": 40,
+      "goal_diff": 5,
+      "points": 13
+    }
+  ],
+  "warnings": [
+    "Sample standings are synthetic contract data (W/D/L and points are consistent); replace with live extraction output.",
+    "Stats reflect page at capture time; verify before production use."
+  ],
+  "provenance": {
+    "acquisition": "mcp_browser_snapshot",
+    "snapshot_ref": null,
+    "llm": {
+      "provider": "groq",
+      "model": "your-groq-model-id"
+    }
+  }
+}

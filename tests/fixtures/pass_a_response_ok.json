@@ -1,0 +1,28 @@
+{
+  "competition": "Premier League",
+  "season_label": "2025-2026",
+  "source_url": "https://fbref.com/en/comps/9/Premier-League-Stats",
+  "page_title": "Premier League Stats | FBref.com",
+  "country": "England",
+  "tier_label": "1st Tier",
+  "gender": "Male",
+  "league_structure_url": null,
+  "leaders": [
+    {
+      "category": "most_goals",
+      "category_label": "Most Goals",
+      "player": "Erling Haaland",
+      "team": "Manchester City",
+      "value": 22
+    },
+    {
+      "category": "most_assists",
+      "category_label": "Most Assists",
+      "player": "Bruno Fernandes",
+      "team": "Manchester United",
+      "value": 17
+    }
+  ],
+  "standings": [],
+  "warnings": []
+}

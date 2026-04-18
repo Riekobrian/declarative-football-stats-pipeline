@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "rank": 1,
+      "squad": "Arsenal",
+      "played": 28,
+      "wins": 23,
+      "draws": 1,
+      "losses": 4,
+      "goals_for": 64,
+      "goals_against": 21,
+      "goal_diff": 43,
+      "points": 70
+    },
+    {
+      "rank": 2,
+      "squad": "Aston Villa",
+      "played": 28,
+      "wins": 22,
+      "draws": 1,
+      "losses": 5,
+      "goals_for": 63,
+      "goals_against": 22,
+      "goal_diff": 41,
+      "points": 67
+    }
+  ]
+}

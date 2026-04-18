@@ -1,0 +1,34 @@
+# Virtual environments
+fbref/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Testing / tools
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets (copy from .env.example)
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Pipeline outputs (keep sample JSON tracked; ignore generated runs)
+outputs/epl_season.json
+outputs/last_run.json
+outputs/history/**
+# Raw captures (keep directory with .gitkeep only)
+outputs/raw/**
+!outputs/raw/.gitkeep
